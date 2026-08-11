@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "프로제토",
+      "path": ".",
+    },
+    {
+      "name": "궁전제과",
+      "path": "../궁전제과",
+    },
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "프로제토",
+  },
+}
